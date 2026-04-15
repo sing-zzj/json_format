@@ -1,0 +1,155 @@
+{
+  "start_url": "http://example.com/",
+  "max_depth": 1,
+  "fetch_method": "fetcher",
+  "status_code": 200,
+  "error": null,
+  "links": [
+    {
+      "text": "Learn more",
+      "href_resolved": "https://iana.org/domains/example",
+      "sublinks": [
+        {
+          "text": "",
+          "href_resolved": "http://www.iana.org/",
+          "sublinks": []
+        },
+        {
+          "text": "Domains",
+          "href_resolved": "http://www.iana.org/domains",
+          "sublinks": []
+        },
+        {
+          "text": "Protocols",
+          "href_resolved": "http://www.iana.org/protocols",
+          "sublinks": []
+        },
+        {
+          "text": "Numbers",
+          "href_resolved": "http://www.iana.org/numbers",
+          "sublinks": []
+        },
+        {
+          "text": "About",
+          "href_resolved": "http://www.iana.org/about",
+          "sublinks": []
+        },
+        {
+          "text": "RFC 2606",
+          "href_resolved": "http://www.iana.org/go/rfc2606",
+          "sublinks": []
+        },
+        {
+          "text": "RFC 6761",
+          "href_resolved": "http://www.iana.org/go/rfc6761",
+          "sublinks": []
+        },
+        {
+          "text": "IANA-managed Reserved Domains",
+          "href_resolved": "http://www.iana.org/domains/reserved",
+          "sublinks": []
+        },
+        {
+          "text": "Domain Names",
+          "href_resolved": "http://www.iana.org/domains",
+          "sublinks": []
+        },
+        {
+          "text": "Root Zone Registry",
+          "href_resolved": "http://www.iana.org/domains/root",
+          "sublinks": []
+        },
+        {
+          "text": ".INT Registry",
+          "href_resolved": "http://www.iana.org/domains/int",
+          "sublinks": []
+        },
+        {
+          "text": ".ARPA Registry",
+          "href_resolved": "http://www.iana.org/domains/arpa",
+          "sublinks": []
+        },
+        {
+          "text": "IDN Repository",
+          "href_resolved": "http://www.iana.org/domains/idn-tables",
+          "sublinks": []
+        },
+        {
+          "text": "Number Resources",
+          "href_resolved": "http://www.iana.org/numbers",
+          "sublinks": []
+        },
+        {
+          "text": "Abuse Information",
+          "href_resolved": "http://www.iana.org/abuse",
+          "sublinks": []
+        },
+        {
+          "text": "Protocols",
+          "href_resolved": "http://www.iana.org/protocols",
+          "sublinks": []
+        },
+        {
+          "text": "Protocol Registries",
+          "href_resolved": "http://www.iana.org/protocols",
+          "sublinks": []
+        },
+        {
+          "text": "Time Zone Database",
+          "href_resolved": "http://www.iana.org/time-zones",
+          "sublinks": []
+        },
+        {
+          "text": "About Us",
+          "href_resolved": "http://www.iana.org/about",
+          "sublinks": []
+        },
+        {
+          "text": "News",
+          "href_resolved": "http://www.iana.org/news",
+          "sublinks": []
+        },
+        {
+          "text": "Performance",
+          "href_resolved": "http://www.iana.org/performance",
+          "sublinks": []
+        },
+        {
+          "text": "Excellence",
+          "href_resolved": "http://www.iana.org/about/excellence",
+          "sublinks": []
+        },
+        {
+          "text": "Archive",
+          "href_resolved": "http://www.iana.org/archive",
+          "sublinks": []
+        },
+        {
+          "text": "Contact Us",
+          "href_resolved": "http://www.iana.org/contact",
+          "sublinks": []
+        },
+        {
+          "text": "Public Technical Identifiers",
+          "href_resolved": "https://pti.icann.org/",
+          "sublinks": []
+        },
+        {
+          "text": "ICANN",
+          "href_resolved": "https://www.icann.org/",
+          "sublinks": []
+        },
+        {
+          "text": "Privacy Policy",
+          "href_resolved": "https://www.icann.org/privacy/policy",
+          "sublinks": []
+        },
+        {
+          "text": "Terms of Service",
+          "href_resolved": "https://www.icann.org/privacy/tos",
+          "sublinks": []
+        }
+      ]
+    }
+  ]
+}

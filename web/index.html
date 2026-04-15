@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>在线 JSON 查看器</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">JSON Viewer</p>
+          <h1>在线 JSON 查看器</h1>
+          <p class="hero-copy">支持折叠、数组字段导航，以及在格式化 JSON 树中右键编辑、删除和下载。</p>
+        </div>
+      </header>
+
+      <section class="ingest-panel">
+        <div class="panel-card">
+          <label class="section-title" for="jsonFile">上传 JSON 文件</label>
+          <input id="jsonFile" type="file" accept=".json,application/json" />
+        </div>
+        <div class="panel-card grow">
+          <label class="section-title" for="jsonInput">粘贴 JSON 文本</label>
+          <textarea id="jsonInput" placeholder="在这里粘贴 JSON 文本..."></textarea>
+          <div class="actions">
+            <button id="loadJsonButton" class="primary" type="button">加载 JSON</button>
+            <button id="clearButton" class="ghost" type="button">清空</button>
+          </div>
+          <p id="messageBar" class="message-bar"></p>
+        </div>
+      </section>
+
+      <main class="workspace">
+        <aside class="sidebar">
+          <section class="panel-card">
+            <div class="section-title">数组导航</div>
+            <div id="arraySummary" class="meta-block">先在右侧 JSON 树里点击“设为导航数组”。</div>
+
+            <label class="field-label" for="fieldSelect">导航字段</label>
+            <select id="fieldSelect" disabled>
+              <option value="">请选择字段</option>
+            </select>
+
+            <label class="field-label" for="filterInput">字段值筛选</label>
+            <input id="filterInput" type="text" placeholder="完全匹配字符串值" disabled />
+
+            <div id="navList" class="nav-list empty-state">暂无可导航项</div>
+          </section>
+        </aside>
+
+        <section class="viewer-pane">
+          <div class="viewer-toolbar">
+            <button id="expandAllButton" class="ghost" type="button" disabled>全部展开</button>
+            <button id="collapseAllButton" class="ghost" type="button" disabled>折叠</button>
+          </div>
+          <p class="viewer-tip">右键任意节点可编辑值、删除节点，或下载当前 JSON。</p>
+          <div id="jsonTree" class="json-tree empty-state">上传或粘贴 JSON 后开始查看。</div>
+        </section>
+      </main>
+    </div>
+
+    <div id="contextMenu" class="context-menu hidden" role="menu">
+      <button id="contextEdit" type="button" role="menuitem">编辑值</button>
+      <button id="contextDelete" type="button" role="menuitem">删除节点</button>
+      <button id="contextDownload" type="button" role="menuitem">下载当前 JSON</button>
+    </div>
+
+    <div id="editModal" class="modal hidden" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal="true"></div>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-header">
+          <div>
+            <p class="section-title">右键编辑</p>
+            <h2 id="modalTitle">编辑节点值</h2>
+            <p id="modalPath" class="modal-path"></p>
+          </div>
+        </div>
+
+        <label class="field-label" for="modalType">值类型</label>
+        <select id="modalType">
+          <option value="string">string</option>
+          <option value="number">number</option>
+          <option value="boolean">boolean</option>
+          <option value="null">null</option>
+          <option value="object">object</option>
+          <option value="array">array</option>
+        </select>
+
+        <label class="field-label" for="modalValue">值内容</label>
+        <textarea id="modalValue" class="modal-value" placeholder="请输入值"></textarea>
+        <p id="modalHint" class="modal-hint"></p>
+
+        <div class="actions">
+          <button id="modalSave" class="primary" type="button">保存并自动应用</button>
+          <button id="modalCancel" class="ghost" type="button">取消</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
